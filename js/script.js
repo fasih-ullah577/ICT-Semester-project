@@ -24,3 +24,17 @@ if (inquiryForm) {
     inquiryForm.reset();
   });
 }
+
+
+// Front-end demonstration for the enrollment form. No data is transmitted or stored.
+const enrollmentForm = document.querySelector('#enrollmentForm');
+
+if (enrollmentForm) {
+  enrollmentForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    const message = document.querySelector('#enrollmentMessage');
+    message.textContent = 'Thank you! Your enrollment request has been completed for this demo. Your information has not been sent or stored.';
+    message.classList.add('success-message');
+    enrollmentForm.reset();
+  });
+}

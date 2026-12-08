@@ -11,6 +11,7 @@ PAGES
 - faculty.html: Faculty profiles
 - programs.html: Academic programs
 - contact.html: Student inquiry form
+- enrollment.html: Student enrollment / application form
 
 FOLDERS
 - css/style.css: Shared styles for all pages
@@ -21,7 +22,7 @@ IMPORTANT CUSTOMIZATION
 - This prototype uses sample department copy, sample faculty names, and sample contact information.
 - Replace all sample information with verified details from your university.
 - Faculty and banner images currently load from Unsplash URLs and require an internet connection.
-- The inquiry form is front-end only. It displays a confirmation message but does not send or store submissions.
+- The inquiry and enrollment forms are front-end demonstrations. They display confirmation messages but do not send or store submissions. Connect a backend before collecting real student applications.
 - Change the department name, university name, email, address, programs, and faculty details before submitting.
 
 The website uses beginner-friendly HTML, one shared CSS file, and a small JavaScript file for the mobile navigation and form demonstration.

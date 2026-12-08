@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Apply to the Department of Computer Science."
+    />
+    <title>Enrollment | Department of Computer Science</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">CS</span
+          ><span>Department of<br /><strong>Computer Science</strong></span></a
+        >
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a class="active" href="enrollment.html">Apply now</a></li>
+          <li><a class="nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero enrollment-hero">
+        <div class="container page-hero-content">
+          <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+          <h1>Take the first<br /><span>step forward.</span></h1>
+          <p>
+            Complete the form below to register your interest in joining our
+            department.
+          </p>
+        </div>
+      </section>
+      <section class="section enrollment-section">
+        <div class="container enrollment-layout">
+          <aside class="enrollment-aside">
+            <p class="eyebrow">APPLICATION FORM</p>
+            <h2>Let’s get to know <span class="accent">you.</span></h2>
+            <p class="enrollment-intro">
+              Share your details and academic preferences. Please make sure the
+              information you provide is accurate.
+            </p>
+            <div class="enrollment-step">
+              <span>01</span>
+              <div>
+                <strong>Your information</strong>
+                <p>Basic contact and personal details</p>
+              </div>
+            </div>
+            <div class="enrollment-step">
+              <span>02</span>
+              <div>
+                <strong>Academic background</strong>
+                <p>Your previous education and chosen program</p>
+              </div>
+            </div>
+            <div class="enrollment-step">
+              <span>03</span>
+              <div>
+                <strong>Submit your interest</strong>
+                <p>Review your details before submitting</p>
+              </div>
+            </div>
+            <div class="enrollment-help">
+              <strong>Need assistance?</strong>
+              <p>
+                Contact the department if you have questions about eligibility
+                or admissions.
+              </p>
+              <a class="text-link" href="contact.html"
+                >Contact the department ↗</a
+              >
+            </div>
+          </aside>
+          <form class="enrollment-form" id="enrollmentForm">
+            <div class="form-heading">
+              <div>
+                <p class="eyebrow">STUDENT ENROLLMENT</p>
+                <h2>Enrollment details</h2>
+              </div>
+              <span class="required-note">* Required fields</span>
+            </div>
+            <fieldset class="form-section">
+              <legend>Personal information</legend>
+              <div class="form-grid">
+                <div class="form-row">
+                  <label for="fullName">Full name <span>*</span></label
+                  ><input
+                    id="fullName"
+                    name="fullName"
+                    type="text"
+                    placeholder="As written on your documents"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="fatherName"
+                    >Father / guardian name <span>*</span></label
+                  ><input
+                    id="fatherName"
+                    name="fatherName"
+                    type="text"
+                    placeholder="Enter full name"
+                    required
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="emailAddress">Email address <span>*</span></label
+                  ><input
+                    id="emailAddress"
+                    name="email"
+                    type="email"
+                    placeholder="you@example.com"
+                    
+                    required
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="phoneNumber">Phone number <span>*</span></label
+                  ><input
+                    id="phoneNumber"
+                    name="phone"
+                    type="tel"
+                    placeholder="03XX XXXXXXX"
+                    
+                    required
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="dateOfBirth">Date of birth <span>*</span></label
+                  ><input
+                    id="dateOfBirth"
+                    name="dateOfBirth"
+                    type="date"
+                    required
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="gender">Gender</label
+                  ><select id="gender" name="gender">
+                    <option value="">Select an option</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Prefer not to say</option>
+                  </select>
+                </div>
+                <div class="form-row form-full">
+                  <label for="address">Residential address <span>*</span></label
+                  ><textarea
+                    id="address"
+                    name="address"
+                    rows="3"
+                    placeholder="Street, area, city"
+                    required
+                  ></textarea>
+                </div>
+              </div>
+            </fieldset>
+            <fieldset class="form-section">
+              <legend>Academic information</legend>
+              <div class="form-grid">
+                <div class="form-row">
+                  <label for="programChoice"
+                    >Program applying for <span>*</span></label
+                  ><select id="programChoice" name="program" required>
+                    <option value="">Choose a program</option>
+                    <option>BS Computer Science</option>
+                    <option>Software Engineering</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <label for="studyShift">Preferred shift</label
+                  ><select id="studyShift" name="shift">
+                    <option value="">Select a shift</option>
+                    <option>Morning</option>
+                    <option>Afternoon</option>
+                    <option>Evening</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <label for="previousQualification"
+                    >Previous qualification <span>*</span></label
+                  ><select
+                    id="previousQualification"
+                    name="qualification"
+                    required
+                  >
+                    <option value="">Select qualification</option>
+                    <option>FSc Pre-Engineering</option>
+                    <option>FSc Pre-Medical</option>
+                    <option>ICS</option>
+                    <option>DAE</option>
+                    <option>A-Level</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <label for="passingYear">Year of completion</label
+                  ><input
+                    id="passingYear"
+                    name="passingYear"
+                    type="number"
+                    min="1990"
+                    max="2035"
+                    placeholder="e.g. 2026"
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="marks">Obtained marks / grade</label
+                  ><input
+                    id="marks"
+                    name="marks"
+                    type="text"
+                    placeholder="e.g. 850 / 1100 or A"
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="institution">Previous institution</label
+                  ><input
+                    id="institution"
+                    name="institution"
+                    type="text"
+                    placeholder="School / college name"
+                  />
+                </div>
+              </div>
+            </fieldset>
+            <label class="consent-row"
+              ><input type="checkbox" name="consent" required /><span
+                >I confirm that the information provided is accurate to the best
+                of my knowledge. <b>*</b></span
+              ></label
+            >
+            <button class="button button-green enrollment-submit" type="submit">
+              Submit enrollment request <span>↗</span>
+            </button>
+            <p class="form-message" id="enrollmentMessage" aria-live="polite">
+              Demo form only — your information will not be sent or saved.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand footer-brand" href="index.html"
+          ><span class="brand-mark">CS</span
+          ><span>Department of<br /><strong>Computer Science</strong></span></a
+        >
+        <p>Knowledge. Creativity. Progress.</p>
+        <div class="footer-links">
+          <a href="about.html">About</a><a href="faculty.html">Faculty</a
+          ><a href="programs.html">Programs</a
+          ><a href="enrollment.html">Apply</a><a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 Department of Computer Science</span
+        ><span>University website prototype</span>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
