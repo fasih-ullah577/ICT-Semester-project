@@ -1,37 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact | Computer Science</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-  <header class="site-header"><nav class="navbar container">
-    <a class="brand" href="index.html"><span class="brand-mark">CS</span><span>Department of<br><strong>Computer Science</strong></span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="faculty.html">Faculty</a></li><li><a href="programs.html">Programs</a></li><li><a class="nav-cta active-cta" href="contact.html">Contact</a></li></ul>
-  </nav></header>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html"><span class="brand-mark">CS</span><span>Department of<br><strong>Computer
+            Science</strong></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About US</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a class="nav-cta active-cta" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
   <main>
-    <section class="page-hero contact-hero"><div class="container page-hero-content"><p class="eyebrow">WE'RE HERE TO HELP</p><h1>Start a<br><span>conversation.</span></h1><p>Ask a question about our department, programs, or student life.</p></div></section>
+    <section class="page-hero contact-hero">
+      <div class="container page-hero-content">
+        <p class="eyebrow">WE'RE HERE TO HELP</p>
+        <h1>Start a<br><span>conversation.</span></h1>
+        <p>Ask a question about our department, programs, or student life.</p>
+      </div>
+    </section>
     <section class="section container contact-layout">
-      <div class="contact-details"><p class="eyebrow">GET IN TOUCH</p><h2>We'd be glad<br>to hear from you.</h2><p class="muted">Use the inquiry form and the department team can guide you to the right information.</p>
-        <div class="contact-item"><span class="contact-icon">⌖</span><div><strong>Visit us</strong><p>Department of Computer Science<br>Your University Name, Your City</p></div></div>
-        <div class="contact-item"><span class="contact-icon">✉</span><div><strong>Email</strong><p>cs.department@example.edu</p></div></div>
-        <div class="contact-item"><span class="contact-icon">◷</span><div><strong>Office hours</strong><p>Monday – Friday<br>9:00 AM – 4:00 PM</p></div></div>
+      <div class="contact-details">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>We'd be glad<br>to hear from you.</h2>
+        <p class="muted">Use the inquiry form and the department team can guide you to the right information.</p>
+        <div class="contact-item"><span class="contact-icon">⌖</span>
+          <div><strong>Visit us</strong>
+            <p>Department of Computer Science<br>Your University Name, Your City</p>
+          </div>
+        </div>
+        <div class="contact-item"><span class="contact-icon">✉</span>
+          <div><strong>Email</strong>
+            <p>cs.department@example.edu</p>
+          </div>
+        </div>
+        <div class="contact-item"><span class="contact-icon">◷</span>
+          <div><strong>Office hours</strong>
+            <p>Monday – Friday<br>9:00 AM – 4:00 PM</p>
+          </div>
+        </div>
       </div>
       <form class="inquiry-form" id="inquiryForm">
-        <p class="eyebrow">STUDENT INQUIRY</p><h2>Send us a message.</h2>
-        <div class="form-row"><label for="name">Full name</label><input type="text" id="name" name="name" placeholder="Enter your name" required></div>
-        <div class="form-row"><label for="email">Email address</label><input type="email" id="email" name="email" placeholder="you@example.com" required></div>
-        <div class="form-row"><label for="program">Program of interest</label><select id="program" name="program" required><option value="">Select a program</option><option>BS Computer Science</option><option>Software Engineering</option><option>General inquiry</option></select></div>
-        <div class="form-row"><label for="message">Your message</label><textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea></div>
+        <p class="eyebrow">STUDENT INQUIRY</p>
+        <h2>Send us a message.</h2>
+        <div class="form-row"><label for="name">Full name</label><input type="text" id="name" name="name"
+            placeholder="Enter your name" required></div>
+        <div class="form-row"><label for="email">Email address</label><input type="email" id="email" name="email"
+            placeholder="you@example.com" required></div>
+        <div class="form-row"><label for="program">Program of interest</label><select id="program" name="program"
+            required>
+            <option value="">Select a program</option>
+            <option>BS Computer Science</option>
+            <option>Software Engineering</option>
+            <option>General inquiry</option>
+          </select></div>
+        <div class="form-row"><label for="message">Your message</label><textarea id="message" name="message" rows="5"
+            placeholder="How can we help you?" required></textarea></div>
         <button class="button button-green" type="submit">Submit inquiry <span>↗</span></button>
-        <p class="form-message" id="formMessage" aria-live="polite">Prototype form only: submissions are not sent or stored.</p>
+        <p class="form-message" id="formMessage" aria-live="polite">Prototype form only: submissions are not sent or
+          stored.</p>
       </form>
     </section>
   </main>
-  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="index.html"><span class="brand-mark">CS</span><span>Department of<br><strong>Computer Science</strong></span></a><p>Knowledge. Creativity. Progress.</p><div class="footer-links"><a href="about.html">About</a><a href="faculty.html">Faculty</a><a href="programs.html">Programs</a><a href="contact.html">Contact</a></div></div><div class="container footer-bottom"><span>© 2026 Department of Computer Science</span><span>University website prototype</span></div></footer>
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="brand footer-brand" href="index.html"><span
+          class="brand-mark">CS</span><span>Department of<br><strong>Computer Science</strong></span></a>
+      <p>Knowledge. Creativity. Progress.</p>
+      <div class="footer-links"><a href="about.html">About</a><a href="faculty.html">Faculty</a><a
+          href="programs.html">Programs</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Department of Computer Science</span><span>University website
+        prototype</span></div>
+  </footer>
   <script src="js/script.js"></script>
 </body>
+
 </html>
